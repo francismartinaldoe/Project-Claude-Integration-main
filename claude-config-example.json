@@ -1,0 +1,35 @@
+{
+  "_readme": "Example MCP server configuration. Replace <PATH-TO-REPO> with the absolute path of this repository (forward slashes) and <your-jira-mcp-host> with your JIRA MCP server. Credentials stay in mcp/.env.dev / .env.test / .env.prod, never in this file. Build first with: npm install && npm run build",
+  "mcpServers": {
+
+    "CPI-DEV": {
+      "command": "node",
+      "args": [
+        "--env-file=<PATH-TO-REPO>/mcp/.env.dev",
+        "<PATH-TO-REPO>/dist/mcp/CPI_MCP/index.js"
+      ]
+    },
+
+    "CPI-TEST": {
+      "command": "node",
+      "args": [
+        "--env-file=<PATH-TO-REPO>/mcp/.env.test",
+        "<PATH-TO-REPO>/dist/mcp/CPI_MCP/index.js"
+      ]
+    },
+
+    "CPI-PROD": {
+      "command": "node",
+      "args": [
+        "--env-file=<PATH-TO-REPO>/mcp/.env.prod",
+        "<PATH-TO-REPO>/dist/mcp/CPI_MCP/index.js"
+      ]
+    },
+
+    "jira": {
+      "type": "http",
+      "url": "https://<your-jira-mcp-host>/mcp"
+    }
+
+  }
+}

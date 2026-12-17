@@ -1,0 +1,25 @@
+{
+  "_readme": "Gatekeeper-Goofy iFlow Watchlist — Add iFlows here to include them in batch MIRROR comparison reports. Run /batch-compare to generate a combined HTML report for all entries. The entries below are examples: replace them with your own iFlow IDs and package IDs.",
+  "defaultSource": "DEV",
+  "defaultTarget": "TEST",
+  "iflows": [
+    {
+      "id": "Example_Opportunity_Replication",
+      "name": "Example Opportunity Replication",
+      "package": "ExampleSalesCloudFlows",
+      "notes": ""
+    },
+    {
+      "id": "Example_Quote_Update",
+      "name": "Example Quote Update",
+      "package": "ExampleCPQFlows",
+      "notes": ""
+    },
+    {
+      "id": "Example_Employee_Data_Sync",
+      "name": "Example Employee Data Sync",
+      "package": "ExampleSalesCloudFlows",
+      "notes": ""
+    }
+  ]
+}
